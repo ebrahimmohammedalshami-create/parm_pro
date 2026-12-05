@@ -161,4 +161,5 @@ docker-compose up --build -d
 | شهادة الامتثال الرقابي | `GET/POST` | `/api/v1/audit/export` | تصدير حزمة التدقيق المعتمدة مع البصمة الرقمية وفق معايير ISO-27001 و NCA |
 #   p a r m _ p r o  
  #   p a r m _ p r o  
+ #   p a r m _ p r o  
  
